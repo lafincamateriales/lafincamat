@@ -1,4 +1,4 @@
-<!doctype html>
+!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
@@ -140,6 +140,76 @@
     }
     @media(max-width:420px){.dashboard-stats,.stats{grid-template-columns:1fr 1fr}.stat strong{font-size:18px}}
 
+  
+/* ===== LA FINCA / REDISEÑO 2026 — inspiración en POS comerciales ===== */
+:root{
+ --lf-ink:#202522;--lf-muted:#778078;--lf-line:#e7eae5;--lf-bg:#f3f5f2;
+ --lf-card:#ffffff;--lf-brand:#b35a2e;--lf-brand-dark:#93431f;--lf-soft:#f8eee8;
+ --lf-green:#2f8060;--lf-sidebar:#202722;--lf-sidebar-muted:#aab5ad;
+ --sidebar:258px;--radius:15px;
+}
+html,body{background:var(--lf-bg)!important;color:var(--lf-ink)!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important}
+body{font-size:14px;letter-spacing:-.01em}
+#appView{padding:94px 34px 48px calc(var(--sidebar) + 34px)!important;background:var(--lf-bg)!important}
+#appView>.top{height:72px;position:fixed!important;inset:0 0 auto var(--sidebar);z-index:25;margin:0!important;padding:0 34px!important;background:#fff!important;border-bottom:1px solid var(--lf-line)!important;box-shadow:0 2px 10px rgba(26,40,30,.035);backdrop-filter:none!important}
+#appView>.top>div{display:flex;align-items:center;gap:14px}
+#appView>.top h2{font-size:17px!important;font-weight:780;letter-spacing:-.5px!important}
+#appView>.top h2:before{content:"";display:inline-block;width:4px;height:22px;background:var(--lf-brand);border-radius:5px;margin-right:12px;vertical-align:-5px}
+.welcome{font-size:12px!important;color:var(--lf-muted)!important}
+.logout{border:1px solid var(--lf-line)!important;background:#f7f8f6!important;color:#465149!important;border-radius:10px!important;padding:10px 15px!important}
+.workspace-nav{width:var(--sidebar)!important;inset:0 auto 0 0!important;padding:24px 16px 22px!important;gap:5px!important;background:var(--lf-sidebar)!important;box-shadow:5px 0 24px rgba(20,30,23,.08);border:0!important;border-radius:0!important}
+.workspace-nav:before{content:"LA FINCA"!important;display:block!important;color:#fff!important;font-size:21px!important;letter-spacing:1.5px!important;font-weight:900!important;padding:8px 12px 3px!important}
+.workspace-nav:after{content:"MATERIALES PARA CONSTRUCCIÓN"!important;display:block!important;color:#9eaaa1!important;font-size:9px!important;letter-spacing:1.15px!important;padding:0 12px 27px!important}
+.nav-btn{min-height:43px!important;padding:10px 13px!important;gap:12px!important;border-radius:10px!important;color:#c4cec6!important;font-size:12.5px!important;font-weight:620!important;letter-spacing:0!important}
+.nav-btn:before{content:""!important;width:19px;height:19px;display:inline-grid;place-items:center;flex:0 0 19px;font-size:15px;line-height:1;color:#9aa79e}
+.nav-btn:nth-child(1):before{content:"⌂"!important}.nav-btn:nth-child(2):before{content:"▣"!important}.nav-btn:nth-child(3):before{content:"▦"!important}.nav-btn:nth-child(4):before{content:"⇩"!important}.nav-btn:nth-child(5):before{content:"♙"!important}.nav-btn:nth-child(6):before{content:"▤"!important}.nav-btn:nth-child(7):before{content:"↗"!important}.nav-btn:nth-child(8):before{content:"▱"!important}.nav-btn:nth-child(9):before{content:"◉"!important}.nav-btn:nth-child(10):before{content:"▥"!important}.nav-btn:nth-child(11):before{content:"♧"!important}.nav-btn:nth-child(12):before{content:"☷"!important}.nav-btn:nth-child(13):before{content:"♧"!important}.nav-btn:nth-child(14):before{content:"▧"!important}
+.nav-btn:hover{background:#303b34!important;color:#fff!important}.nav-btn.active{background:var(--lf-brand)!important;color:#fff!important;box-shadow:0 5px 14px rgba(179,90,46,.23)}.nav-btn.active:before{color:#fff!important}
+#memberTile,#setupTile{border:1px solid var(--lf-line)!important;border-radius:14px!important;margin-bottom:20px!important}
+.workspace-view{margin:0 0 22px!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important}
+.workspace-view>.module-head{align-items:center;margin:0 0 22px!important;padding:0 0 16px!important;border-bottom:1px solid #e2e7e1!important}
+.workspace-view>.module-head h3{font-size:24px!important;font-weight:820!important;letter-spacing:-.8px!important;color:#202923!important;margin:0 0 5px!important}
+.workspace-view>.module-head .hint{font-size:12px!important;color:#89938b!important}
+.module-card,.tile{background:var(--lf-card)!important;border:1px solid var(--lf-line)!important;border-radius:14px!important;padding:20px!important;box-shadow:0 3px 12px rgba(29,43,32,.035)!important}
+.module-card h3,.tile h3{font-size:14px!important;font-weight:760!important;color:#303a33!important;letter-spacing:-.2px}
+.module-grid{gap:16px!important}
+.stats{gap:14px!important;margin:0 0 18px!important}
+.stat{position:relative;overflow:hidden;background:#fff!important;border:1px solid var(--lf-line)!important;border-radius:14px!important;padding:19px 20px!important;min-height:104px;box-shadow:0 3px 12px rgba(29,43,32,.025)}
+.stat:after{content:"";position:absolute;right:-18px;top:-25px;width:82px;height:82px;border-radius:50%;background:var(--lf-soft);opacity:.8}
+.stat span{position:relative;z-index:1;font-size:11px!important;font-weight:650;color:#89938b!important;letter-spacing:.02em}
+.stat strong{position:relative;z-index:1;display:block;font-size:25px!important;font-weight:820!important;letter-spacing:-1px!important;color:#27332b!important;margin-top:12px!important}
+.dashboard-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.quick-actions{gap:9px!important}.quick-actions button{min-height:42px!important;padding:10px 15px!important}
+button{border-radius:9px!important;font-weight:700!important}
+.action-btn,.primary{background:var(--lf-brand)!important;color:white!important;border:1px solid var(--lf-brand)!important;box-shadow:0 3px 8px rgba(179,90,46,.12)}
+.action-btn:hover,.primary:hover{background:var(--lf-brand-dark)!important}
+.soft-btn,.secondary{background:#f5f7f4!important;border:1px solid var(--lf-line)!important;color:#465149!important}
+input,select,textarea,.workspace-view input,.workspace-view select{min-height:42px!important;padding:10px 12px!important;border:1px solid #dfe5df!important;border-radius:9px!important;background:#fff!important;font-size:13px!important;color:#27332b!important}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(179,90,46,.10)!important;border-color:var(--lf-brand)!important}
+label{font-size:11px!important;font-weight:750!important;color:#667269!important;letter-spacing:.015em}
+.table-wrap{border:1px solid var(--lf-line)!important;border-radius:11px!important;background:#fff!important;overflow:auto}
+table{border-collapse:separate!important;border-spacing:0!important;font-size:12px!important;min-width:620px}
+th{background:#f7f9f6!important;color:#77837a!important;font-size:10px!important;font-weight:800!important;letter-spacing:.06em!important;padding:14px 12px!important}
+td{padding:13px 12px!important;border-bottom:1px solid #edf0ec!important;color:#3e4941!important}
+tr:last-child td{border-bottom:0!important}
+.status{border-radius:7px!important;background:#fff2e9!important;color:#9a4d27!important;padding:6px 9px!important;font-weight:750!important}
+.status.paid{background:#eaf5ee!important;color:#347454!important}.status.overdue{background:#fff0ed!important;color:#b24d3c!important}
+#posView>.module-grid{grid-template-columns:minmax(0,1.6fr) minmax(350px,.85fr)!important;align-items:start!important;gap:18px!important}
+#posView>.module-grid>.module-card:first-child{min-height:520px}
+#posView>.module-grid>.module-card:last-child{position:sticky!important;top:90px!important;border:1px solid #ead9cf!important;box-shadow:0 8px 25px rgba(64,43,30,.07)!important}
+#posSearch{min-height:50px!important;font-size:14px!important;padding:13px 16px!important;background:#fbfcfa!important}
+.cart-rows{min-height:190px!important;max-height:40vh!important}
+.cart-line{padding:13px 3px!important;border-bottom:1px solid #edf0ec!important}
+.checkout-total{border-top:1px solid var(--lf-line)!important;padding:19px 0!important;margin-top:12px!important}
+.checkout-total span{font-size:12px;color:#78837a;font-weight:700}.checkout-total strong{font-size:32px!important;color:var(--lf-brand)!important;font-weight:850!important;letter-spacing:-1.2px}
+#checkoutBtn{min-height:50px!important;font-size:13px!important;letter-spacing:.01em}
+#receiptTile,#supplierModule{background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important}
+#receiptTile>h3,#supplierModule h3{font-size:23px!important}
+.message{border-radius:9px!important}
+#loginView{border-radius:18px!important;box-shadow:0 18px 55px rgba(31,43,34,.1)!important;border:1px solid var(--lf-line)!important}
+@media(max-width:900px){:root{--sidebar:220px}#appView{padding-left:calc(var(--sidebar) + 22px)!important;padding-right:22px!important}#appView>.top{padding:0 22px!important}#posView>.module-grid{grid-template-columns:minmax(0,1.2fr) minmax(290px,.9fr)!important}}
+@media(max-width:700px){:root{--sidebar:0px}#appView{padding:128px 13px 28px!important}#appView>.top{height:62px;inset:0 0 auto 0;padding:0 14px!important}#appView>.top h2{font-size:15px!important}.workspace-nav{position:fixed!important;inset:62px 0 auto 0!important;width:100%!important;height:54px!important;display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto!important;padding:6px 9px!important;gap:5px!important;box-shadow:0 3px 10px rgba(20,30,23,.12)}.workspace-nav:before,.workspace-nav:after{display:none!important}.nav-btn{flex:0 0 auto!important;width:auto!important;min-height:39px!important;padding:8px 11px!important;white-space:nowrap}.nav-btn:before{display:none!important}.workspace-view>.module-head h3{font-size:21px!important}#posView>.module-grid{grid-template-columns:1fr!important}#posView>.module-grid>.module-card:last-child{position:static!important}.dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.module-grid{grid-template-columns:1fr!important}.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.field-grid{grid-template-columns:1fr!important}.module-card,.tile{padding:15px!important}.stat{padding:15px!important;min-height:92px}.stat strong{font-size:21px!important}}
+@media(max-width:390px){.dashboard-stats,.stats{grid-template-columns:1fr 1fr!important}.stat strong{font-size:18px!important}#appView>.top{padding:0 10px!important}}
+
   </style>
 </head>
 <body>
@@ -166,7 +236,7 @@
 
     <section class="card panel hidden" id="appView">
       <div class="top">
-        <div><h2>Panel de acceso</h2><div class="welcome" id="userLabel"></div></div>
+        <div><h2>Centro de operaciones</h2><div class="welcome" id="userLabel"></div></div>
         <button class="logout" id="logoutBtn" type="button">Cerrar sesión</button>
       </div>
       <div class="tile hidden" id="setupTile">
