@@ -1,329 +1,444 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="es">
-
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1E1E1E">
+<meta name="description" content="La Finca - Materiales para Construcción en Navojoa, Sonora.">
+<title>La Finca | Materiales para Construcción</title>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+:root {
+  --rust:#B35A2E;
+  --sand:#E7DFD6;
+  --gray:#4B4B4B;
+  --ink:#1E1E1E;
+  --white:#fff;
+}
 
-<title>Materiales La Finca | Materiales para Construcción</title>
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--ink);
+  background:#fff;
+  line-height:1.55;
+}
 
-<meta name="description" content="Encuentra cemento, mortero, yeso, varilla, armex, alambre y mucho más para tu construcción.">
+a {color:inherit;text-decoration:none}
+.wrap {width:min(1120px,92%);margin:auto}
 
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/responsive.css">
+header {
+  background:white;
+  border-bottom:1px solid #e9e4df;
+  position:sticky;
+  top:0;
+  z-index:5;
+}
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com">
+.nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  padding:14px 0;
+}
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+.brand {display:flex;align-items:center;gap:12px}
+.brand-logo {width:58px;height:58px;object-fit:contain}
+.brand-name {font-weight:800;letter-spacing:3px;font-size:20px}
+.brand-sub {font-size:9px;letter-spacing:2px;color:var(--gray)}
 
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+nav {display:flex;gap:24px;font-size:14px;font-weight:bold}
+nav a:hover {color:var(--rust)}
 
+.btn {
+  display:inline-block;
+  background:var(--rust);
+  color:white;
+  padding:13px 20px;
+  border-radius:4px;
+  font-weight:bold;
+  border:2px solid var(--rust);
+}
+
+.btn:hover {background:#91451f}
+.btn.outline {background:transparent;color:white;border-color:white}
+
+.hero {
+  background:
+  linear-gradient(90deg,rgba(30,30,30,.88),rgba(30,30,30,.55)),
+  url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85') center/cover;
+  color:white;
+  padding:100px 0;
+}
+
+.hero-copy {max-width:650px}
+.eyebrow {
+  text-transform:uppercase;
+  letter-spacing:3px;
+  color:#e9b18f;
+  font-size:12px;
+  font-weight:bold;
+}
+
+.hero h1 {font-size:clamp(38px,6vw,66px);line-height:1.04}
+.hero p {font-size:18px;max-width:550px}
+.actions {display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+section {padding:70px 0}
+.section-head {text-align:center;max-width:680px;margin:0 auto 36px}
+.section-head .eyebrow {color:var(--rust)}
+h2 {font-size:clamp(28px,4vw,40px);line-height:1.15}
+.muted {color:#68625d}
+
+.products {background:#f7f4f1}
+.grid {display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product {
+  background:white;
+  border:1px solid #e8e1db;
+  padding:25px;
+  border-radius:6px;
+}
+
+.product img {
+  width:100%;
+  height:170px;
+  object-fit:cover;
+  border-radius:4px;
+  margin-bottom:14px;
+}
+
+.product .price {
+  font-size:20px;
+  font-weight:800;
+  margin:12px 0;
+  color:var(--rust);
+}
+
+.product .product-link {
+  display:inline-block;
+  margin-top:12px;
+  color:var(--rust);
+  font-weight:bold;
+}
+
+.product h3 {margin:0 0 6px}
+.product p {color:#68625d;font-size:14px}
+
+.band {background:var(--sand)}
+.band-inner {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:28px;
+}
+
+.steps {display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step {padding:22px;border-left:3px solid var(--rust);background:#faf8f6}
+.step strong {display:block;font-size:18px}
+
+footer {background:var(--ink);color:white;padding:38px 0}
+.foot {display:flex;justify-content:space-between;gap:20px}
+.foot small {color:#c8c2bc}
+
+.whatsapp {
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#218c54;
+  color:white;
+  padding:14px 18px;
+  border-radius:40px;
+  font-weight:bold;
+  z-index:8;
+}
+
+@media(max-width:760px) {
+  nav {display:none}
+  .hero {padding:75px 0}
+  .grid,.steps {grid-template-columns:1fr 1fr}
+  .band-inner,.foot {flex-direction:column}
+}
+
+@media(max-width:480px) {
+  .grid,.steps {grid-template-columns:1fr}
+}
+</style>
 </head>
 
 <body>
 
 <header>
+<div class="wrap nav">
 
-<nav class="navbar">
-
-<div class="logo">
-
-<img src="img/logo.png" alt="Materiales La Finca">
-
-</div>
-
-<ul class="menu">
-
-<li><a href="#inicio">Inicio</a></li>
-
-<li><a href="#productos">Productos</a></li>
-
-<li><a href="#nosotros">Nosotros</a></li>
-
-<li><a href="#clientes">Construcción</a></li>
-
-<li><a href="facturacion.html">Facturación</a></li>
-
-</ul>
-
-<div class="acciones">
-
-<a class="btn-nav" href="#productos">
-
-<section class="catalogo-tools">
-
-<input
-id="buscar"
-type="text"
-placeholder="Buscar materiales...">
-
-<select id="categoria">
-
-<option value="Todos">Todas las categorías</option>
-
-<option>Cal</option>
-
-<option>Cemento</option>
-
-<option>Mortero</option>
-
-<option>Yeso</option>
-
-<option>Armex</option>
-
-<option>Varilla</option>
-
-<option>Alambre</option>
-
-<option>Clavos</option>
-
-</select>
-
-</section>Productos
+<a class="brand" href="#inicio">
+<img class="brand-logo" src="logo.png" alt="Logo La Finca">
+<span>
+<span class="brand-name">LA FINCA</span><br>
+<span class="brand-sub">MATERIALES PARA CONSTRUCCIÓN</span>
+</span>
 </a>
 
-<a class="btn-whatsapp"
-target="_blank"
-href="https://wa.me/526421128745">
-
-<i class="fab fa-whatsapp"></i>
-
-</a>
-
-</div>
-
-<div class="hamburger">
-
-<span></span>
-<span></span>
-<span></span>
-
-</div>
-
+<nav>
+<a href="#productos">Productos</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#cotizar">Cotizaciones</a>
 </nav>
 
+<a class="btn" href="https://wa.me/526421128745">
+Cotiza por WhatsApp
+</a>
+
+</div>
 </header>
 
-<!-- HERO -->
+<main>
 
 <section class="hero" id="inicio">
+<div class="wrap hero-copy">
 
-<div class="overlay"></div>
+<div class="eyebrow">La base de tus proyectos</div>
 
-<div class="hero-content">
-
-<img src="img/logo.png" class="hero-logo">
-
-<h1>
-
-Todo para tu construcción,<br>
-
-<span>en un solo lugar.</span>
-
-</h1>
+<h1>Todo para construir.<br>Todo en un solo lugar.</h1>
 
 <p>
-
-Materiales de calidad para construir con confianza.
-
-Cemento, mortero, yeso, armex, varilla, alambre y más.
-
+En La Finca encuentras materiales para construcción
+y atención directa para cotizar lo que tu obra necesita.
 </p>
 
-<div class="hero-buttons">
-
-<a href="#productos" class="btn-principal">
-
-Ver Productos
-
+<div class="actions">
+<a class="btn" href="https://wa.me/526421128745">
+Solicitar cotización
 </a>
-
-<a target="_blank"
-
-href="https://wa.me/526421128745?text=Hola,%20quiero%20cotizar%20materiales."
-
-class="btn-secundario">
-
-Cotizar Ahora
-
-</a>
-
+<a class="btn outline" href="#productos">Ver materiales</a>
 </div>
 
 </div>
-
 </section>
 
-<!-- BENEFICIOS -->
+<section class="products" id="productos">
+<div class="wrap">
 
-<section class="beneficios">
-
-<div class="beneficio">
-
-<i class="fa-solid fa-medal"></i>
-
-<h3>Calidad</h3>
-
-<p>Materiales de marcas reconocidas.</p>
-
-</div>
-
-<div class="beneficio">
-
-<i class="fa-solid fa-truck-fast"></i>
-
-<h3>Entrega</h3>
-
-<p>Servicio rápido a domicilio.</p>
-
-</div>
-
-<div class="beneficio">
-
-<i class="fa-solid fa-headset"></i>
-
-<h3>Atención</h3>
-
-<p>Asesoría personalizada.</p>
-
-</div>
-
-<div class="beneficio">
-
-<i class="fa-solid fa-tags"></i>
-
-<h3>Precios</h3>
-
-<p>Competitivos todos los días.</p>
-
-</div>
-
-</section>
-
-<!-- PRODUCTOS -->
-
-<section id="productos" class="productos">
-
-<div class="titulo">
-
-<h2>
-
-Nuestros Productos
-
-</h2>
-
-<p>
-
-Todo lo necesario para tu proyecto.
-
+<div class="section-head">
+<div class="eyebrow">Nuestro catálogo</div>
+<h2>Materiales para cada etapa de tu obra</h2>
+<p class="muted">
+Estamos en Navojoa, Sonora. Consulta disponibilidad y precios.
 </p>
-
 </div>
 
-<div id="contenedor-productos">
-
-<!-- JS -->
-
+<div id="catalog-status" class="muted" style="text-align:center">
+Cargando catálogo de La Finca...
 </div>
 
+<div class="grid" id="product-grid"></div>
+
+</div>
 </section>
 
-<!-- CARRITO -->
+<section id="nosotros">
+<div class="wrap">
 
-<section class="carrito">
-
-<div id="carrito"></div>
-
-</section>
-
-<!-- CLIENTES -->
-
-<section class="clientes" id="clientes">
-
-<div class="imagen">
-
-<img src="img/clientes.jpg">
-
-</div>
-
-<div class="texto">
-
-<h2>
-
-Cada proyecto comienza con materiales de confianza.
-
-</h2>
-
-<p>
-
-Desde remodelaciones hasta nuevas construcciones,
-nuestros materiales forman parte de cientos de proyectos.
-
+<div class="section-head">
+<div class="eyebrow">La Finca</div>
+<h2>Construimos confianza contigo</h2>
+<p class="muted">
+Somos tu punto de contacto para encontrar materiales
+de construcción para tus proyectos.
 </p>
-
-<p class="nota">
-
-*Imagen con fines ilustrativos.*
-
-</p>
-
 </div>
 
+<div class="steps">
+<div class="step">
+<strong>Atención directa</strong>
+<span>Habla con nosotros para resolver tus dudas.</span>
+</div>
+
+<div class="step">
+<strong>Cotización sencilla</strong>
+<span>Envíanos tu lista por WhatsApp.</span>
+</div>
+
+<div class="step">
+<strong>Para tu proyecto</strong>
+<span>Consulta opciones para tu obra.</span>
+</div>
+</div>
+
+</div>
 </section>
 
-<!-- CONTACTO -->
-
-<section class="contacto">
-
-<h2>
-
-Contáctanos
-
-</h2>
-
-<div class="datos">
+<section class="band" id="cotizar">
+<div class="wrap band-inner">
 
 <div>
-
-<i class="fa-solid fa-phone"></i>
-
-642 112 8745
-
+<div class="eyebrow">¿Listo para comenzar?</div>
+<h2>Solicita tu cotización hoy</h2>
+<p>Mándanos los materiales y cantidades que necesitas.</p>
 </div>
 
-<div>
-
-<i class="fa-solid fa-envelope"></i>
-
-lafincamaterialesnavojoa@gmail.com
+<a class="btn" href="https://wa.me/526421128745">
+Enviar mensaje por WhatsApp
+</a>
 
 </div>
-
-</div>
-
 </section>
+
+</main>
 
 <footer>
+<div class="wrap foot">
+<div>
+<div class="brand-name">LA FINCA</div>
+<small>Materiales para Construcción</small>
+</div>
 
-<p>
-
-© 2026 Materiales La Finca.
-
-Todos los derechos reservados.
-
-</p>
-
+<small>
+Navojoa, Sonora<br>
+WhatsApp: 642 112 8745<br>
+© La Finca. Todos los derechos reservados.
+</small>
+</div>
 </footer>
 
-<script src="js/productos.js"></script>
+<a class="whatsapp" href="https://wa.me/526421128745">
+WhatsApp
+</a>
 
-<script src="js/carrito.js"></script>
+<script>
+(() => {
 
-<script src="js/app.js"></script>
+const SUPABASE_URL =
+"https://yxixthtavcvunwpxzmow.supabase.co";
+
+const SUPABASE_PUBLISHABLE_KEY =
+"sb_publishable_4w5U6gJEnIou6Tv92a9l3Q_H5_GuXNZ";
+
+const WHATSAPP_NUMBER = "526421128745";
+
+const grid = document.getElementById("product-grid");
+const status = document.getElementById("catalog-status");
+
+const money = (amount,currency) => {
+
+  if(amount === null || amount === undefined || Number(amount) <= 0)
+    return "Consultar precio";
+
+  try {
+    return new Intl.NumberFormat("es-MX",{
+      style:"currency",
+      currency:currency || "MXN"
+    }).format(Number(amount));
+  } catch {
+    return "$" + Number(amount).toFixed(2);
+  }
+};
+
+const safeText = value =>
+  String(value ?? "").replace(/[&<>"']/g,ch => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[ch]);
+
+function renderProducts(products) {
+
+  grid.replaceChildren();
+
+  if(!products.length) {
+    status.textContent =
+      "Aún no hay productos publicados. Activa Publicado en internet desde el POS y habilita la tienda web.";
+    return;
+  }
+
+  status.textContent =
+    `${products.length} productos disponibles`;
+
+  products.forEach(product => {
+
+    const name = safeText(product.name);
+    const description = safeText(
+      product.description || "Consulta más información por WhatsApp."
+    );
+    const category = safeText(
+      product.category_name || "Materiales para construcción"
+    );
+
+    const image = product.image_url
+      ? `<img src="${safeText(product.image_url)}" alt="${name}" loading="lazy">`
+      : "";
+
+    const price = safeText(
+      money(product.price,product.currency)
+    );
+
+    const message = encodeURIComponent(
+      `Hola, quiero información sobre ${product.name}.`
+    );
+
+    const card = document.createElement("article");
+    card.className = "product";
+
+    card.innerHTML = `
+      ${image}
+      <small class="eyebrow">${category}</small>
+      <h3>${name}</h3>
+      <p>${description}</p>
+      <div class="price">${price}</div>
+      <a class="product-link"
+         href="https://wa.me/${WHATSAPP_NUMBER}?text=${message}"
+         target="_blank" rel="noopener">
+         Cotizar por WhatsApp →
+      </a>
+    `;
+
+    grid.appendChild(card);
+  });
+}
+
+async function loadCatalog() {
+
+  try {
+
+    const query =
+      "select=product_id,name,description,unit,category_name,price,price_includes_tax,image_url,stock_quantity,in_stock,currency,web_sort_order&order=web_sort_order.asc,name.asc";
+
+    const response = await fetch(
+      `${SUPABASE_URL}/rest/v1/la_finca_public_catalog?${query}`,
+      {
+        headers: {
+          apikey: SUPABASE_PUBLISHABLE_KEY,
+          Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`
+        }
+      }
+    );
+
+    if(!response.ok)
+      throw new Error("Error consultando el catálogo");
+
+    const products = await response.json();
+
+    renderProducts(products);
+
+  } catch(error) {
+
+    status.textContent =
+      "No pudimos cargar el catálogo. Puedes solicitar información por WhatsApp.";
+
+    console.error(error);
+
+  }
+}
+
+loadCatalog();
+
+})();
+</script>
 
 </body>
-
 </html>
